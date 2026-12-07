@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F4F5F7"/>
+  <ellipse cx="200" cy="316" rx="126" ry="22" fill="#E1E3E8"/>
+  <!-- Ceramic/Clay Organic Trinket Dish -->
+  <path d="M84 228C84 186 134 156 200 156C266 156 316 186 316 228C316 272 264 302 200 302C136 302 84 272 84 228Z" fill="#FAF6F0" stroke="#D8CFC4" stroke-width="3.5"/>
+  <ellipse cx="200" cy="222" rx="94" ry="52" fill="#F2ECE4" stroke="#E5DDD2" stroke-width="2"/>
+  <!-- Gold Rim Highlight -->
+  <path d="M92 224C98 188 142 162 200 162C258 162 302 188 308 224" stroke="#D4A359" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <!-- Sculpted Clay Bunny Figurine Resting on Dish Edge -->
+  <ellipse cx="144" cy="176" rx="22" ry="26" fill="#FFFFFF" stroke="#DED8D0" stroke-width="2"/>
+  <ellipse cx="136" cy="140" rx="7" ry="18" transform="rotate(-8 136 140)" fill="#FFFFFF" stroke="#DED8D0" stroke-width="2"/>
+  <ellipse cx="152" cy="140" rx="7" ry="18" transform="rotate(8 152 140)" fill="#FFFFFF" stroke="#DED8D0" stroke-width="2"/>
+  <ellipse cx="136" cy="141" rx="3" ry="10" transform="rotate(-8 136 141)" fill="#F2AFC0"/>
+  <ellipse cx="152" cy="141" rx="3" ry="10" transform="rotate(8 152 141)" fill="#F2AFC0"/>
+  <circle cx="137" cy="170" r="2.2" fill="#27272A"/>
+  <circle cx="151" cy="170" r="2.2" fill="#27272A"/>
+  <circle cx="132" cy="176" r="3.5" fill="#F2AFC0" opacity="0.8"/>
+  <circle cx="156" cy="176" r="3.5" fill="#F2AFC0" opacity="0.8"/>
+  <ellipse cx="144" cy="175" rx="2.5" ry="1.8" fill="#D9728C"/>
+  <!-- Miniature Gold Ring & Clay Flowers inside Dish -->
+  <circle cx="224" cy="228" r="14" stroke="#D4A359" stroke-width="4"/>
+  <circle cx="224" cy="214" r="4" fill="#B8325A"/>
+  <circle cx="256" cy="238" r="9" fill="#E98EA5"/>
+  <circle cx="256" cy="238" r="3.5" fill="#F6D186"/>
+  <circle cx="192" cy="244" r="7" fill="#9EC5AB"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F4F5F7"/>
+  <ellipse cx="200" cy="336" rx="108" ry="16" fill="#E1E3E8"/>
+  <!-- Beechwood Base -->
+  <rect x="108" y="302" width="184" height="28" rx="12" fill="#C99B6B"/>
+  <rect x="108" y="302" width="184" height="10" rx="5" fill="#D9AE80"/>
+  <!-- Pastel Rainbow Arch Behind -->
+  <path d="M126 302C126 226 159 182 200 182C241 182 274 226 274 302" stroke="#E98EA5" stroke-width="18" stroke-linecap="round"/>
+  <path d="M144 302C144 238 169 200 200 200C231 200 256 238 256 302" stroke="#F4D392" stroke-width="16" stroke-linecap="round"/>
+  <path d="M162 302C162 250 179 218 200 218C221 218 238 250 238 302" stroke="#9FC6B3" stroke-width="14" stroke-linecap="round"/>
+  <!-- Sleeping Baby Clay Figurine on Cloud -->
+  <ellipse cx="200" cy="292" rx="54" ry="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <circle cx="176" cy="284" r="14" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <circle cx="224" cy="284" r="14" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <!-- Baby Head & Knit Hat -->
+  <circle cx="200" cy="252" r="24" fill="#FAD7C4"/>
+  <path d="M176 250C176 234 188 224 200 224C212 224 224 234 224 250Z" fill="#B8325A"/>
+  <circle cx="200" cy="220" r="7" fill="#FFFDF9"/>
+  <path d="M189 255C192 258 195 258 197 255" stroke="#57433A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M203 255C206 258 209 258 211 255" stroke="#57433A" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="187" cy="260" r="4" fill="#F294A5" opacity="0.7"/>
+  <circle cx="213" cy="260" r="4" fill="#F294A5" opacity="0.7"/>
+  <!-- Tiny Wooden Heart Keepsake -->
+  <path d="M256 258C256 252 263 249 267 254C271 249 278 252 278 258C278 266 267 273 267 273C267 273 256 266 256 258Z" fill="#D9728C"/>
+</svg>

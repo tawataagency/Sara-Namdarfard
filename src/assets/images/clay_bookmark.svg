@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F4F5F7"/>
+  <ellipse cx="200" cy="342" rx="95" ry="14" fill="#E2E4E9"/>
+  <!-- Bookmark Ribbon Card -->
+  <path d="M148 64C148 55.1634 155.163 48 164 48H236C244.837 48 252 55.1634 252 64V322L200 286L148 322V64Z" fill="#FFFDF9" stroke="#D6D3D1" stroke-width="3"/>
+  <!-- Soft Botanical Clay Relief Stem -->
+  <path d="M200 264C200 218 192 174 205 132" stroke="#4D7C5D" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M198 228C180 220 172 206 176 196C188 198 196 212 198 228Z" fill="#6BA37C"/>
+  <path d="M200 198C218 188 228 176 222 164C210 168 202 182 200 198Z" fill="#5B8F6C"/>
+  <path d="M198 168C182 158 176 146 182 138C192 142 197 154 198 168Z" fill="#7FB890"/>
+  <!-- Clay Blossom Topper -->
+  <circle cx="206" cy="118" r="18" fill="#D9728C"/>
+  <circle cx="188" cy="110" r="14" fill="#E98EA5"/>
+  <circle cx="222" cy="112" r="14" fill="#E98EA5"/>
+  <circle cx="196" cy="94" r="13" fill="#F2AFC0"/>
+  <circle cx="216" cy="96" r="13" fill="#F2AFC0"/>
+  <circle cx="205" cy="110" r="9" fill="#F6D186"/>
+  <!-- Tassel Hole & Silk Cord -->
+  <circle cx="200" cy="68" r="5" fill="#E2E4E9" stroke="#B8325A" stroke-width="2.5"/>
+  <path d="M200 63C200 44 216 32 230 38" stroke="#B8325A" stroke-width="3" stroke-linecap="round"/>
+  <!-- Tiny Clay Ladybug Detail -->
+  <circle cx="222" cy="238" r="8" fill="#B8325A"/>
+  <circle cx="220" cy="236" r="1.5" fill="#1C1C21"/>
+  <circle cx="225" cy="240" r="1.5" fill="#1C1C21"/>
+</svg>

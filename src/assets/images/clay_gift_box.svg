@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F4F5F7"/>
+  <ellipse cx="200" cy="336" rx="122" ry="18" fill="#E1E3E8"/>
+  <!-- Open Keepsake Gift Box -->
+  <rect x="86" y="148" width="228" height="170" rx="18" fill="#FAF7F2" stroke="#D6CFC4" stroke-width="3"/>
+  <rect x="98" y="160" width="204" height="146" rx="12" fill="#EFEAE1"/>
+  <!-- Ribbon Band -->
+  <rect x="190" y="148" width="20" height="170" fill="#B8325A"/>
+  <!-- Inside Mini Mug / Charm / Card -->
+  <rect x="114" y="180" width="76" height="106" rx="10" fill="#FFFFFF" stroke="#E2DCD2" stroke-width="2"/>
+  <circle cx="152" cy="218" r="18" fill="#F2AFC0"/>
+  <circle cx="152" cy="218" r="7" fill="#B8325A"/>
+  <line x1="130" y1="252" x2="174" y2="252" stroke="#9CA3AF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="136" y1="264" x2="168" y2="264" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round"/>
+  <!-- Mini Clay Figurine Inside Right Compartment -->
+  <rect x="210" y="180" width="76" height="106" rx="10" fill="#FFFFFF" stroke="#E2DCD2" stroke-width="2"/>
+  <circle cx="248" cy="216" r="17" fill="#FAD7C4"/>
+  <path d="M231 214C231 200 265 200 265 214Z" fill="#5D4037"/>
+  <path d="M235 236H261L266 270H230L235 236Z" fill="#D9728C"/>
+  <!-- Ribbon Bow on Top -->
+  <ellipse cx="176" cy="134" rx="22" ry="14" transform="rotate(-18 176 134)" fill="#B8325A"/>
+  <ellipse cx="224" cy="134" rx="22" ry="14" transform="rotate(18 224 134)" fill="#B8325A"/>
+  <circle cx="200" cy="138" r="10" fill="#9B2649"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F4F5F7"/>
+  <ellipse cx="200" cy="340" rx="110" ry="15" fill="#E1E3E8"/>
+  <!-- Round Wood Topper Base -->
+  <ellipse cx="200" cy="316" rx="92" ry="18" fill="#C99B6B"/>
+  <ellipse cx="200" cy="310" rx="92" ry="16" fill="#DDB284"/>
+  <!-- Floral Arch -->
+  <path d="M126 308C126 198 158 128 200 128C242 128 274 198 274 308" stroke="#C5A368" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="152" cy="156" r="10" fill="#E98EA5"/>
+  <circle cx="200" cy="128" r="12" fill="#B8325A"/>
+  <circle cx="248" cy="156" r="10" fill="#E98EA5"/>
+  <circle cx="174" cy="138" r="7" fill="#9FC6B3"/>
+  <circle cx="226" cy="138" r="7" fill="#9FC6B3"/>
+  <!-- Groom Figurine -->
+  <rect x="158" y="232" width="32" height="58" rx="8" fill="#2A2D38"/>
+  <rect x="164" y="286" width="9" height="22" rx="3" fill="#2A2D38"/>
+  <rect x="176" y="286" width="9" height="22" rx="3" fill="#2A2D38"/>
+  <circle cx="174" cy="206" r="20" fill="#F9D4C0"/>
+  <path d="M154 202C154 186 194 186 194 202C190 194 162 194 154 202Z" fill="#3B2F2F"/>
+  <circle cx="168" cy="206" r="2" fill="#27272A"/>
+  <circle cx="180" cy="206" r="2" fill="#27272A"/>
+  <!-- Bride Figurine -->
+  <path d="M210 232L244 232L258 308L196 308Z" fill="#FFFDF9" stroke="#E5E1DA" stroke-width="2"/>
+  <circle cx="227" cy="208" r="19" fill="#FAD7C4"/>
+  <path d="M207 206C207 186 247 186 247 206C247 220 242 226 238 226C236 212 218 212 216 226C212 226 207 220 207 206Z" fill="#4A352E"/>
+  <circle cx="221" cy="208" r="2" fill="#27272A"/>
+  <circle cx="233" cy="208" r="2" fill="#27272A"/>
+  <!-- Mini Bouquet -->
+  <circle cx="212" cy="252" r="9" fill="#E98EA5"/>
+  <circle cx="206" cy="248" r="5" fill="#B8325A"/>
+  <circle cx="218" cy="248" r="5" fill="#F4D392"/>
+</svg>
